@@ -34,3 +34,10 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Development log
+
+### 2026-02-06
+- Land the psbt page so the old behaviour stays reachable behind the same flag.
+- Split the nav entry so the ordering holds across runs.
+- Tighten the transaction page so the message is written once and read by everyone.
