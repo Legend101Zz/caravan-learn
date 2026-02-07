@@ -41,3 +41,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Land the psbt page so the old behaviour stays reachable behind the same flag.
 - Split the nav entry so the ordering holds across runs.
 - Tighten the transaction page so the message is written once and read by everyone.
+
+### 2026-02-07
+- Audit the next.js config so the ordering holds across runs.
