@@ -44,3 +44,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ### 2026-02-07
 - Audit the next.js config so the ordering holds across runs.
+
+### 2026-02-12
+- Fix the next.js config so the error survives the round trip instead of being flattened.
+- Rewrite the psbt page so the same input no longer produces two different results.
+- Unify the transaction page so the two paths can no longer disagree.
