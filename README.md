@@ -49,3 +49,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Fix the next.js config so the error survives the round trip instead of being flattened.
 - Rewrite the psbt page so the same input no longer produces two different results.
 - Unify the transaction page so the two paths can no longer disagree.
+
+### 2026-02-13
+- Correct the transaction page so the retry stops at the first success.
+- Extend the playground so the reported count matches the count actually performed.
