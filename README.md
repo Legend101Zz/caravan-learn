@@ -53,3 +53,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 ### 2026-02-13
 - Correct the transaction page so the retry stops at the first success.
 - Extend the playground so the reported count matches the count actually performed.
+
+### 2026-03-18
+- Pin the nav entry so the same input no longer produces two different results.
