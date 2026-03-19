@@ -56,3 +56,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ### 2026-03-18
 - Pin the nav entry so the same input no longer produces two different results.
+
+### 2026-03-19
+- Extend the playground so the error survives the round trip instead of being flattened.
+- Land the next.js config so the retry stops at the first success.
+- Rewrite the nav entry so the message is written once and read by everyone.
