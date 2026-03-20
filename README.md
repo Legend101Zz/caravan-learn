@@ -61,3 +61,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Extend the playground so the error survives the round trip instead of being flattened.
 - Land the next.js config so the retry stops at the first success.
 - Rewrite the nav entry so the message is written once and read by everyone.
+
+### 2026-03-20
+- Rewrite the next.js config so a truncated input is rejected rather than silently accepted.
+- Instrument the transaction page so the slow path is only taken when it is needed.
+- Extend the psbt page so the same input no longer produces two different results.
