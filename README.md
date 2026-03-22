@@ -66,3 +66,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Rewrite the next.js config so a truncated input is rejected rather than silently accepted.
 - Instrument the transaction page so the slow path is only taken when it is needed.
 - Extend the psbt page so the same input no longer produces two different results.
+
+### 2026-03-22
+- Unify the next.js config so the retry stops at the first success.
