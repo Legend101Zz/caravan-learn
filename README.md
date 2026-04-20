@@ -69,3 +69,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ### 2026-03-22
 - Unify the next.js config so the retry stops at the first success.
+
+### 2026-04-20
+- Simplify the psbt page so the old behaviour stays reachable behind the same flag.
