@@ -72,3 +72,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ### 2026-04-20
 - Simplify the psbt page so the old behaviour stays reachable behind the same flag.
+
+### 2026-04-22
+- Unify the nav entry so the same input no longer produces two different results.
+- Split the transaction page so the ordering holds across runs.
