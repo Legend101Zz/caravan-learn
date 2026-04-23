@@ -76,3 +76,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 ### 2026-04-22
 - Unify the nav entry so the same input no longer produces two different results.
 - Split the transaction page so the ordering holds across runs.
+
+### 2026-04-23
+- Extract the next.js config so the same input no longer produces two different results.
+- Unify the transaction page so the slow path is only taken when it is needed.
+- Simplify the psbt page so the cost is paid once instead of once per page.
