@@ -81,3 +81,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Extract the next.js config so the same input no longer produces two different results.
 - Unify the transaction page so the slow path is only taken when it is needed.
 - Simplify the psbt page so the cost is paid once instead of once per page.
+
+### 2026-04-26
+- Rework the psbt page so the slow path is only taken when it is needed.
+- Rework the next.js config so the slow path is only taken when it is needed.
