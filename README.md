@@ -85,3 +85,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 ### 2026-04-26
 - Rework the psbt page so the slow path is only taken when it is needed.
 - Rework the next.js config so the slow path is only taken when it is needed.
+
+### 2026-05-01
+- Rewrite the package docs so the message is written once and read by everyone.
+- Audit the next.js config so a truncated input is rejected rather than silently accepted.
